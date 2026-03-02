@@ -1,0 +1,57 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+77
+'Seleccione maquina (1:Plana, 2:Recubridora, 3:Fileteadora) e ingrese precio'
+5
+1
+12
+Tipo, Precio
+7
+0
+1
+8
+Tipo = 1
+7
+0
+1
+8
+Tipo = 2
+6
+1
+9
+descuento
+13
+Precio * 0.23
+13
+6
+1
+9
+descuento
+13
+Precio * 0.17
+13
+13
+6
+1
+9
+descuento
+13
+Precio * 0.11
+13
+6
+1
+5
+total
+18
+Precio - descuento
+4
+1
+30
+'el total a pagar es: ', total
+1

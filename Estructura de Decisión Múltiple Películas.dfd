@@ -1,0 +1,48 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+26
+'ingrese sigla (g, pg, r)'
+5
+1
+5
+sigla
+7
+0
+1
+11
+sigla = 'g'
+7
+0
+1
+12
+sigla = 'pg'
+7
+0
+1
+11
+sigla = 'r'
+13
+4
+1
+13
+'restringido'
+13
+13
+4
+1
+15
+'guia paternal'
+13
+13
+4
+1
+14
+'todo publico'
+13
+1

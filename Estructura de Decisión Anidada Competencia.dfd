@@ -1,0 +1,52 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+31
+'Ingrese Edad, Peso y Estatura'
+5
+1
+7
+E, P, A
+7
+0
+1
+7
+E >= 18
+4
+1
+32
+'No cumple edad. Faltan: ', 18-E
+13
+7
+0
+1
+6
+P > 50
+4
+1
+32
+'No cumple peso. Faltan: ', 50-P
+13
+7
+0
+1
+7
+A > 1.5
+4
+1
+37
+'No cumple estatura. Faltan: ', 1.5-A
+13
+4
+1
+13
+'¡PARTICIPA!'
+13
+13
+13
+1
